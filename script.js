@@ -318,9 +318,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ================================================== */
 
     const projectButtons =
-        document.querySelectorAll(
-            ".project-image"
-        );
+    document.querySelectorAll(
+        "button.project-image"
+    );
 
 
     projectButtons.forEach(button => {

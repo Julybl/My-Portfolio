@@ -3091,3 +3091,218 @@ body.motion-modal-open {
     overflow: hidden;
 }
 
+
+/* ==================================================
+   NOTITAS — PORTFOLIO PROJECT PREVIEW
+================================================== */
+
+.notitas-preview {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    padding: 5%;
+    background:
+        radial-gradient(ellipse at 50% 30%, #315c48 0%, transparent 65%),
+        linear-gradient(145deg, #10271d, #07130e);
+    text-decoration: none;
+}
+
+.notitas-browser {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 12px;
+    background: #f5f1e9;
+    box-shadow: 0 25px 70px rgba(0,0,0,.4);
+    transform: perspective(1200px) rotateX(3deg);
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.notitas-preview:hover .notitas-browser {
+    transform: perspective(1200px) rotateX(0) translateY(-6px) scale(1.015);
+    box-shadow: 0 35px 90px rgba(0,0,0,.55);
+}
+
+.notitas-browser-bar {
+    height: 35px;
+    padding: 0 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #e8e5dd;
+    color: #59665c;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+}
+
+.notitas-dots {
+    display: flex;
+    gap: 5px;
+}
+
+.notitas-dots span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #9aab9e;
+}
+
+.notitas-browser-icon {
+    font-size: 14px;
+}
+
+.notitas-screen {
+    padding: 5% 6%;
+    color: #314b3b;
+    min-height: 310px;
+}
+
+.notitas-screen-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 17px;
+    border-bottom: 1px solid rgba(49,75,59,.15);
+}
+
+.notitas-screen-header > span {
+    font-family: "Manrope", sans-serif;
+    font-weight: 800;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.notitas-screen-header small,
+.notitas-label,
+.notitas-editor-label {
+    font-family: "DM Mono", monospace;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.notitas-screen-content {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 7%;
+    padding-top: 24px;
+}
+
+.notitas-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.notitas-label {
+    margin-bottom: 5px;
+}
+
+.notitas-mini-item {
+    padding: 9px;
+    border-radius: 5px;
+    font-size: 10px;
+    color: #607464;
+}
+
+.notitas-mini-item.active {
+    background: #dce8dc;
+    color: #294b35;
+}
+
+.notitas-mini-button {
+    padding: 9px;
+    border: 1px dashed #91a795;
+    border-radius: 5px;
+    font-size: 9px;
+    text-align: center;
+}
+
+.notitas-editor {
+    padding: 15px;
+    border: 1px solid rgba(49,75,59,.12);
+    border-radius: 8px;
+    background: #fffdf8;
+}
+
+.notitas-editor h2 {
+    margin: 15px 0 8px;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(14px, 2.5vw, 25px);
+    line-height: 1.2;
+    color: #314b3b;
+}
+
+.notitas-editor p {
+    max-width: 330px;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #778477;
+}
+
+.notitas-decoration {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0;
+    font-size: 17px;
+    color: #8ca68d;
+}
+
+.notitas-note-line {
+    height: 1px;
+    width: 90%;
+    margin-top: 12px;
+    background: #e4e9e0;
+}
+
+.notitas-note-line.short {
+    width: 55%;
+}
+
+.project-description {
+    max-width: 580px;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: rgba(255,255,255,.58);
+}
+
+@media (max-width: 600px) {
+    .notitas-screen {
+        min-height: 220px;
+    }
+
+    .notitas-screen-header > span {
+        font-size: 14px;
+    }
+
+    .notitas-screen-header small {
+        font-size: 6px;
+    }
+
+    .notitas-screen-content {
+        gap: 10px;
+    }
+
+    .notitas-sidebar {
+        gap: 7px;
+    }
+
+    .notitas-mini-item,
+    .notitas-mini-button {
+        padding: 6px 4px;
+        font-size: 8px;
+    }
+
+    .notitas-editor {
+        padding: 10px;
+    }
+
+    .notitas-editor p {
+        font-size: 8px;
+    }
+
+    .project-description {
+        font-size: 12px;
+    }
+}
